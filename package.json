@@ -1,0 +1,9 @@
+{
+  "name": "raven-research-platform",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "dev:api": "python -m uvicorn app.main:app --app-dir backend --reload --port 8000", "build": "tsc -b && vite build", "preview": "vite preview", "test:api": "python -m unittest discover -s backend/tests -v" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "typescript": "latest", "react": "latest", "react-dom": "latest", "lucide-react": "latest" },
+  "devDependencies": { "@types/react": "latest", "@types/react-dom": "latest" }
+}
